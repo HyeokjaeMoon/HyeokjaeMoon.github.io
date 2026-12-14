@@ -207,11 +207,24 @@ section { padding-bottom: 80px; }
 .mock .l.g { background: #3fb96a; width: 40%; }
 .mock .big { font-family: var(--mono); font-size: clamp(26px, 4vw, 44px); color: #1e7a44; }
 
+/* 스킬 */
+.sk-intro { margin: -8px 0 22px; font-size: 16px; line-height: 1.7; color: var(--muted); max-width: 720px; }
+.skill-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+.skill { display: flex; flex-direction: column; gap: 12px; padding: 22px; border-radius: 22px; background: var(--surface); border: 1px solid var(--line); transition: transform .2s ease, box-shadow .2s ease; }
+.skill:hover { transform: translateY(-4px); box-shadow: 0 10px 0 -4px var(--green); }
+.sk-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+.sk-name { padding: 5px 10px; border-radius: 8px; background: #1f1d1a; color: #8fe0a8; font-family: var(--mono); font-size: 14px; }
+.sk-since { padding: 3px 10px; border-radius: 12px; background: var(--tint); color: var(--green-ink); font-size: 13px; }
+.sk-what { margin: 0; font-size: 15px; line-height: 1.7; }
+.sk-use { margin: 0; padding: 12px 14px; border-radius: 14px; background: var(--bg); border: 1.5px dashed var(--line); font-size: 14px; line-height: 1.65; color: var(--muted); }
+.sk-use .hand { display: block; font-size: 17px; color: var(--green-ink); padding-bottom: 2px; }
+
 /* 그 밖의 작업 */
 .arch-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 14px; }
 .arch { padding: 20px; display: flex; flex-direction: column; gap: 10px; color: var(--ink); text-decoration: none; border-radius: 20px; background: var(--surface); border: 1px solid var(--line); }
 .arch .ic { width: 46px; height: 46px; border-radius: 14px; background: var(--tint); color: var(--green-ink); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
 .arch:nth-child(odd) .ic { transform: rotate(-6deg); } .arch:nth-child(even) .ic { transform: rotate(5deg); }
+.arch .tx { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
 .arch strong { font-size: 16px; }
 .arch span.d { font-size: 13px; line-height: 1.5; color: var(--muted); }
 .arch span.k { font-family: var(--mono); font-size: 13px; color: var(--green-ink); }
