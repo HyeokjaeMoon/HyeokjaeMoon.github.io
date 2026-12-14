@@ -5,341 +5,256 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>문혁재 · 상상만 하던 걸 이제 진짜로 만들어요</title>
 <meta name="description" content="머릿속으로만 그리던 것들을 요즘 AI랑 하나씩 만들고 있어요. 어릴 때 꿈꾸던 게임, 살면서 불편했던 일, 있으면 좋겠다 싶던 것들.">
+<meta name="theme-color" content="#faf8f2">
 <meta property="og:title" content="문혁재 · 상상만 하던 걸 이제 진짜로 만들어요">
 <meta property="og:description" content="머릿속에만 있던 걸 AI랑 하나씩 꺼내 만드는 중이에요.">
 <meta property="og:image" content="https://hyeokjaemoon.github.io/assets/img/boss-03-fight.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Gaegu:wght@700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
 <script src="assets/site.js"></script>
 </head>
 <body>
-<div class="wrap">
+<a class="skip" href="#main">본문으로 이동</a>
 
-<header class="top">
-  <a class="logo" href="#top"><i aria-hidden="true"></i>문혁재</a>
-  <nav class="nav" aria-label="주 메뉴">
+<header class="site-header">
+  <a class="brand" href="#top"><span class="brand-symbol" aria-hidden="true">문</span><span>문혁재<small>AI BUILDER</small></span></a>
+  <nav aria-label="주 메뉴">
     <a href="#origins">왜 만드냐면</a>
-    <a href="#about">소개</a>
-    <a href="#history">이력</a>
-    <a href="#skills">스킬</a>
     <a href="#work">작업</a>
-    <a href="#contact">연락</a>
-    <button class="switch" type="button" role="switch" aria-checked="false" aria-label="다크 모드">
-      <span class="knob">
-        <svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 4V2M12 22v-2M4.9 4.9 3.5 3.5M20.5 20.5l-1.4-1.4M4 12H2M22 12h-2M4.9 19.1l-1.4 1.4M20.5 3.5l-1.4 1.4M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/></svg>
-        <svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
-      </span>
-    </button>
+    <a href="#how">만드는 방식</a>
+    <a href="#skills">스킬</a>
+    <a href="#history">이력</a>
+    <a href="#about">소개</a>
   </nav>
+  <a class="header-contact" href="#contact">연락</a>
+  <button class="theme-btn" type="button" aria-pressed="false" aria-label="다크 모드">
+    <svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 4V2M12 22v-2M4.9 4.9 3.5 3.5M20.5 20.5l-1.4-1.4M4 12H2M22 12h-2M4.9 19.1l-1.4 1.4M20.5 3.5l-1.4 1.4M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/></svg>
+    <svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+  </button>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-label="메뉴 열기"><span></span><span></span><span></span></button>
 </header>
+<nav class="mobile-nav" aria-label="모바일 메뉴" hidden>
+  <a href="#origins">왜 만드냐면</a><a href="#work">작업</a><a href="#how">만드는 방식</a><a href="#skills">스킬</a><a href="#history">이력</a><a href="#about">소개</a><a href="#contact">연락</a>
+</nav>
 
-<main>
-<section id="top" class="hero hero-why">
-  <div class="spot" aria-hidden="true"></div>
-  <div class="why-text">
-    <span class="tag-hand">머릿속에만 있던 것들</span>
-    <h1><span class="dream">상상만 하던 걸</span><br>이제 진짜로 <span class="made">만들어요.</span></h1>
-    <p class="lead">어릴 때부터 머릿속으로 이것저것 참 많이 만들었어요. 근데 막상 만들려고 하면 할 줄 아는 게 없었고, 배울 시간도 없었죠. 요즘은 AI 덕분에 그게 되더라고요. 그래서 하나씩 꺼내서 만들어 보는 중이에요.</p>
-    <div class="ctas">
-      <a class="btn primary lift" href="#origins">만든 것 보기</a>
-      <a class="btn ghost lift" href="mailto:hyeokjaemoon@gmail.com">이메일 보내기</a>
+<main id="main">
+<div class="wrap">
+<section id="top" class="hero">
+  <div>
+    <p class="eyebrow">Imagine · Build · Ship</p>
+    <h1>상상만 하던 걸<br>이제 진짜로<br><span class="accent">만들어요.</span></h1>
+    <p class="hero-intro">어릴 때부터 머릿속으로 이것저것 참 많이 만들었어요. 근데 막상 만들려고 하면 할 줄 아는 게 없었고, 배울 시간도 없었죠. 요즘은 AI 덕분에 그게 되더라고요. 그래서 하나씩 꺼내서 만들어 보는 중이에요.</p>
+    <div class="hero-actions">
+      <a class="button primary" href="#work">만든 것 보기</a>
+      <a class="button quiet" href="mailto:hyeokjaemoon@gmail.com">이메일 보내기</a>
     </div>
   </div>
-  <div class="why-art" aria-hidden="true">
-    <svg viewBox="0 0 360 330" width="100%" style="max-width:420px">
-      <g class="float">
-        <path d="M70 120 C40 120 30 90 55 78 C50 50 90 40 105 58 C115 30 165 32 172 62 C200 52 225 78 208 100 C228 118 205 145 180 135 C170 158 120 160 112 138 C95 150 70 142 70 120 Z" fill="var(--surface)" stroke="var(--ink)" stroke-width="3" stroke-linejoin="round"/>
-        <circle cx="62" cy="160" r="10" fill="var(--surface)" stroke="var(--ink)" stroke-width="3"/>
-        <circle cx="44" cy="186" r="6" fill="var(--surface)" stroke="var(--ink)" stroke-width="3"/>
-        <path class="twinkle" d="M100 78 l4 12 12 4 -12 4 -4 12 -4 -12 -12 -4 12 -4z" fill="var(--green)"/>
-        <path d="M135 88 c10 -14 30 -14 40 0" fill="none" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"/>
-        <circle cx="150" cy="112" r="6" fill="var(--green)"/><rect x="164" y="104" width="14" height="14" rx="3" fill="none" stroke="var(--green-ink)" stroke-width="3"/>
-      </g>
-      <path class="draw" d="M200 150 C240 170 250 200 262 222" fill="none" stroke="var(--green-ink)" stroke-width="3" stroke-dasharray="6 7" stroke-linecap="round"/>
-      <path d="M250 214 L264 226 L268 208" fill="none" stroke="var(--green-ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-      <g transform="translate(236 228) rotate(-4)">
-        <rect x="0" y="0" width="112" height="64" rx="10" fill="var(--green)"/>
-        <rect x="10" y="10" width="92" height="34" rx="5" fill="var(--on-green)" opacity=".85"/>
-        <circle cx="30" cy="27" r="6" fill="var(--green)"/><rect x="44" y="20" width="44" height="6" rx="3" fill="var(--green)"/><rect x="44" y="30" width="30" height="6" rx="3" fill="var(--green)" opacity=".6"/>
-        <rect x="40" y="50" width="32" height="6" rx="3" fill="var(--on-green)" opacity=".5"/>
-      </g>
-      <text x="96" y="214" font-family="Gaegu, cursive" font-size="22" fill="var(--muted)">머릿속</text>
-      <text x="262" y="316" font-family="Gaegu, cursive" font-size="22" fill="var(--green-ink)">현실</text>
-    </svg>
+  <div class="hero-art">
+    <a class="art-image" href="cases/fog-forest-boss.html">
+      <img src="assets/img/boss-03-fight.jpg" alt="안개 낀 숲속 공터에서 대검을 든 플레이어가 미늘창을 든 이끼 갑옷 기사와 싸우는 장면">
+      <span class="art-vignette" aria-hidden="true"></span>
+      <span class="art-label"><span>01 꿈</span><strong>안개 숲의 보스전</strong><small>Claude Code · Tripo · Mixamo</small></span>
+    </a>
+    <div class="art-caption"><span class="mono">THREE.JS / WEBGPU / 2026.12</span></div>
+    <div class="art-note"><span class="note-line" aria-hidden="true"></span><strong>3일</strong>3D 보스전 게임, 기획부터 배포까지 걸린 시간</div>
   </div>
 </section>
 
-<section id="origins" class="origins">
-  <div class="sec-head"><h2 class="sec">돌아보면 다 이 셋 중 하나예요</h2></div>
+<section class="stat-strip" aria-label="한눈에 보기">
+  <div><b class="accent">대상</b><span>직접 만든 Claude 스킬 Slides-in-Html로 받았어요</span><small>2026 빛나는 인재 아카데미 AI 취업 역량 강화 과정</small></div>
+  <div><b>46건</b><span>결과 화면만 보고 채점하는 AI가 쓴 보고서 (보스전)</span></div>
+  <div><b>8,804줄</b><span>Stack Overrun 코드 분량이에요. 코드는 전부 AI가 썼고 저는 지시문을 썼어요</span></div>
+</section>
+
+<section id="origins" class="section">
+  <p class="eyebrow">Why I build</p>
+  <div class="section-head"><h2>돌아보면 다 이 셋 중 하나예요</h2></div>
   <div class="origin-grid">
-    <div class="origin o1">
+    <div class="origin">
       <span class="o-num">01</span>
-      <svg class="o-ic" viewBox="0 0 48 48" aria-hidden="true"><path class="twinkle" d="M24 4 L28 18 L42 22 L28 26 L24 40 L20 26 L6 22 L20 18 Z" fill="var(--green)"/></svg>
-      <h3>어릴 때부터<br>꿈꾸던 것</h3>
+      <h3>어릴 때부터 꿈꾸던 것</h3>
       <p>어릴 때 "이런 게임 있으면 좋겠다" 하던 거요. 이제는 그냥 직접 만들어 봐요.</p>
-      <div class="o-chips"><a href="cases/fog-forest-boss.html">안개 숲의 보스전</a><a href="cases/stack-overrun.html">Stack Overrun</a><span>숲속의 꼬마 마녀</span><a href="https://github.com/HyeokjaeMoon/spring-leather-workshop">봄빛 가죽공방</a></div>
+      <div class="tags"><a href="cases/fog-forest-boss.html">안개 숲의 보스전</a><a href="cases/stack-overrun.html">Stack Overrun</a><span>숲속의 꼬마 마녀</span><a href="https://github.com/HyeokjaeMoon/spring-leather-workshop">봄빛 가죽공방</a></div>
     </div>
-    <div class="origin o2">
+    <div class="origin">
       <span class="o-num">02</span>
-      <svg class="o-ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M30 6 l12 12 -6 6 -4 -4 -16 16 4 4 -6 6 -12 -12 6 -6 4 4 16 -16 -4 -4z" fill="none" stroke="var(--green-ink)" stroke-width="3.5" stroke-linejoin="round"/></svg>
-      <h3>살면서<br>불편했던 것</h3>
+      <h3>살면서 불편했던 것</h3>
       <p>매번 손으로 하다가 지쳐서, 아예 도구로 만들어 버린 것들이에요.</p>
-      <div class="o-chips"><span>강의 녹음 전사 프로그램</span><a href="#skills">YouTube 요약 스킬</a><a href="https://github.com/Randevu123/stardew-autofishing">스타듀 자동 낚시</a></div>
+      <div class="tags"><span>강의 녹음 전사 프로그램</span><a href="#skills">YouTube 요약 스킬</a><a href="https://github.com/Randevu123/stardew-autofishing">스타듀 자동 낚시</a></div>
     </div>
-    <div class="origin o3">
+    <div class="origin">
       <span class="o-num">03</span>
-      <svg class="o-ic" viewBox="0 0 48 48" aria-hidden="true"><path d="M18 36h12M20 42h8M24 6a12 12 0 0 0-7 21.8c1.2 1 2 2.4 2 4.2h10c0-1.8.8-3.2 2-4.2A12 12 0 0 0 24 6z" fill="none" stroke="var(--green-ink)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      <h3>이런 게 있으면<br>좋겠다 싶은 것</h3>
+      <h3>이런 게 있으면 좋겠다 싶은 것</h3>
       <p>지나가다 떠오른 생각인데, 그냥 넘기기 아까워서 만들어 본 것들이에요.</p>
-      <div class="o-chips"><span>Slides-in-Html</span><span>APU 온라인 캠퍼스</span><a href="https://github.com/Randevu123/handwriting-font-maker">손글씨 폰트 메이커</a><a href="#skills">Claude 스킬들</a></div>
+      <div class="tags"><a href="#skills">Slides-in-Html</a><span>APU 온라인 캠퍼스</span><a href="https://github.com/Randevu123/handwriting-font-maker">손글씨 폰트 메이커</a><a href="#skills">Claude 스킬들</a></div>
+    </div>
+  </div>
+</section>
+</div>
+
+<section id="work" class="section band">
+<div class="wrap">
+  <p class="eyebrow">Selected work</p>
+  <div class="section-head"><h2>제일 오래 붙잡고 있던 것들</h2></div>
+  <div class="project-grid">
+    <article class="project-card">
+      <a class="project-image" href="cases/fog-forest-boss.html">
+        <img src="assets/img/boss-03-fight.jpg" alt="안개 낀 숲속 공터에서 대검을 든 플레이어가 미늘창을 든 이끼 갑옷 기사와 싸우는 장면" loading="lazy">
+        <span class="project-index">01</span><span class="project-open">고민 과정 보기 →</span>
+      </a>
+      <div class="project-meta"><span class="why">01 꿈</span><span>2026.12</span></div>
+      <h3><a href="cases/fog-forest-boss.html">안개 숲의 보스전</a></h3>
+      <p>브라우저에서 돌아가는 3인칭 보스전이에요. AI가 만들고, 결과 화면만 보는 다른 AI가 11개 부분을 네 번씩 채점했어요.</p>
+      <p class="turn"><s>판정 타이밍만 계속 만지기</s><span class="arrow" aria-hidden="true">→</span><b>알고 보니 동작이 90° 돌아가 있었어요</b></p>
+      <div class="tags"><span>Claude Code</span><span>Tripo · Mixamo</span><span>11 시스템</span><span>46 비평 보고서</span><span>0 콘솔 에러</span></div>
+      <div class="links"><a class="text-link" href="https://hyeokjaemoon.github.io/fog-forest-boss/">플레이</a><a class="text-link" href="https://github.com/HyeokjaeMoon/fog-forest-boss">소스</a></div>
+    </article>
+    <article class="project-card">
+      <a class="project-image" href="cases/stack-overrun.html">
+        <img src="assets/img/stack-combat.jpg" alt="회로판 위에서 작은 로봇이 몰려오는 버그 무리에게 탄을 쏘는 픽셀 게임 화면" loading="lazy">
+        <span class="project-index">02</span><span class="project-open">고민 과정 보기 →</span>
+      </a>
+      <div class="project-meta"><span class="why">01 꿈</span><span>2026.12</span></div>
+      <h3><a href="cases/stack-overrun.html">Stack Overrun</a></h3>
+      <p>몰려오는 버그를 코드 블록으로 짠 무기로 막아 내는 픽셀 게임이에요. 그림도 소리도 전부 코드로 만들었고, 한국어·영어·일본어로 할 수 있어요.</p>
+      <p class="turn"><s>1.5배 확대 픽셀</s><span class="arrow" aria-hidden="true">→</span><b>실패 기준에 걸려서 2배로 되돌렸어요</b></p>
+      <div class="tags"><span>Claude Code</span><span>WebGL2</span><span>84 비평 기록</span><span>0 외부 그림·소리 파일</span><span>3 지원 언어</span></div>
+      <div class="links"><a class="text-link" href="https://hyeokjaemoon.github.io/stack-overrun/">플레이</a><a class="text-link" href="https://github.com/HyeokjaeMoon/stack-overrun">소스와 점수표</a></div>
+    </article>
+  </div>
+</div>
+</section>
+
+<div class="wrap">
+<section id="how" class="section">
+  <div class="how-grid">
+    <div>
+      <p class="eyebrow">How I work</p>
+      <h2>코드는 AI가 써요.<br>뭘 왜 만들지는 제가 정하고요.</h2>
+      <p class="lead">개발은 따로 배운 적이 없어요. 대신 AI한테 뭘 만들지, 어떻게 나오면 실패인지, 언제 그만할지를 정해 주고, 결과는 제가 직접 확인해요.</p>
+    </div>
+    <div class="workflow">
+      <div class="workflow-row"><span class="workflow-tag">01</span><h3>뭘 원하는지부터 물어봐요</h3><p>누가 왜 쓰는지 먼저 정리하고, 이번엔 안 만들 것도 미리 정해 둬요.</p></div>
+      <div class="workflow-row"><span class="workflow-tag">02</span><h3>실패 기준을 글로 써 둬요</h3><p>"게임처럼 보이면 실패"처럼, 화면만 보고도 판단할 수 있게요.</p></div>
+      <div class="workflow-row"><span class="workflow-tag">03</span><h3>만드는 AI, 보는 AI를 따로 둬요</h3><p>코드는 안 보고 결과 화면만 보는 AI한테 점수를 받아요.</p></div>
+      <div class="workflow-row"><span class="workflow-tag">04</span><h3>언제 멈출지 정해 둬요</h3><p>몇 번 돌리고 멈출지 미리 정하고, 못 넘은 점수도 그대로 적어 둬요.</p></div>
     </div>
   </div>
 </section>
 
-<section class="how">
-  <div class="how-text">
-    <span class="tag-hand">만드는 방식</span>
-    <h2 class="how-h">코드는 AI가 써요.<br>뭘 왜 만들지는 제가 정하고요.</h2>
-    <p class="lead">개발은 따로 배운 적이 없어요. 대신 AI한테 뭘 만들지, 어떻게 나오면 실패인지, 언제 그만할지를 정해 주고, 결과는 제가 직접 확인해요.</p>
-    <div class="hint" aria-hidden="true">제가 실제로 고민했던 거예요. 한번 골라 보세요
-      <svg width="86" height="34" viewBox="0 0 86 34"><path class="draw" d="M2 24 C26 32 52 30 78 10 M66 8 L80 8 L76 22" fill="none" stroke="var(--green-ink)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-    </div>
-  </div>
-  <div class="board">
-    <span class="tape" style="top:-12px;left:40px;width:100px;transform:rotate(-6deg)"></span>
-    <svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" style="position:absolute;top:-14px;right:28px"><path class="twinkle" d="M12 2 L14 10 L22 12 L14 14 L12 22 L10 14 L2 12 L10 10 Z" fill="var(--green)"/></svg>
-    <div class="board-head"><h2>결정 보드</h2><span class="mono muted" style="font-size:13px" data-count>고름 0 · 버림 0</span></div>
-    <p>보스전 게임 만들 때 실제로 고민했던 선택지예요. 한 번 누르면 고름, 두 번 누르면 버림.</p>
-    <div class="board-grid">
-      <button class="opt" type="button" data-real="0" data-name="어디서 만들까: 클라우드 작업 공간"><span class="grp">어디서 만들까</span><span class="lbl">클라우드 작업 공간</span><span class="real" aria-hidden="true">진짜 고른 것</span><span class="chk" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></button>
-      <button class="opt" type="button" data-real="1" data-name="어디서 만들까: GPU 있는 내 PC"><span class="grp">어디서 만들까</span><span class="lbl">GPU 있는 내 PC</span><span class="real" aria-hidden="true">진짜 고른 것</span><span class="chk" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></button>
-      <button class="opt" type="button" data-real="0" data-name="캐릭터는: 전부 코드로"><span class="grp">캐릭터는</span><span class="lbl">전부 코드로</span><span class="real" aria-hidden="true">진짜 고른 것</span><span class="chk" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></button>
-      <button class="opt" type="button" data-real="1" data-name="캐릭터는: 3D 생성 AI에 맡김"><span class="grp">캐릭터는</span><span class="lbl">3D 생성 AI에 맡김</span><span class="real" aria-hidden="true">진짜 고른 것</span><span class="chk" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></button>
-      <button class="opt" type="button" data-real="0" data-name="언제 멈출까: 좋아질 때까지"><span class="grp">언제 멈출까</span><span class="lbl">좋아질 때까지</span><span class="real" aria-hidden="true">진짜 고른 것</span><span class="chk" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></button>
-      <button class="opt" type="button" data-real="1" data-name="언제 멈출까: 7점 또는 4라운드"><span class="grp">언제 멈출까</span><span class="lbl">7점 또는 4라운드</span><span class="real" aria-hidden="true">진짜 고른 것</span><span class="chk" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></button>
-    </div>
-    <div class="board-foot">
-      <button class="btn outline" type="button" data-reveal>제가 고른 거 보기</button>
-      <span class="verdict" data-verdict hidden></span>
-    </div>
-  </div>
-</section>
-
-<div aria-hidden="true" style="padding-bottom:36px"><svg width="100%" height="24" viewBox="0 0 1072 24" preserveAspectRatio="none"><path d="M0 12 Q 33 0 67 12 T 134 12 T 201 12 T 268 12 T 335 12 T 402 12 T 469 12 T 536 12 T 603 12 T 670 12 T 737 12 T 804 12 T 871 12 T 938 12 T 1005 12 T 1072 12" fill="none" stroke="var(--green)" stroke-width="2.5" opacity=".5"/></svg></div>
-
-<section aria-label="한눈에 보기">
-  <div class="stats">
-    <div class="stat hl lift"><span class="tape" style="top:-10px;right:24px;width:54px;height:20px;transform:rotate(8deg)"></span><b>대상</b><span>직접 만든 Claude 스킬 Slides-in-Html로 받았어요<br><small class="muted">2026 빛나는 인재 아카데미 AI 취업 역량 강화 과정</small></span></div>
-    <div class="stat lift"><b>3일</b><span>3D 보스전 게임, 기획부터 배포까지 걸린 시간</span></div>
-    <div class="stat lift"><b>46건</b><span>결과 화면만 보고 채점하는 AI가 쓴 보고서 (보스전)</span></div>
-    <div class="stat lift"><b>8,804줄</b><span>Stack Overrun 코드 분량이에요. 코드는 전부 AI가 썼고 저는 지시문을 썼어요</span></div>
+<section id="skills" class="section" style="padding-top:0">
+  <p class="eyebrow">Claude skills</p>
+  <div class="section-head"><h2>만들어서 쓰는 Claude 스킬</h2><p>같은 설명을 두 번 하기 싫어서 만들었어요</p></div>
+  <p class="lab-intro">Claude 스킬은 자주 하는 일을 순서와 규칙까지 묶어 둔 설명서예요. 한 번 만들어 두면 이름만 불러도 매번 같은 방식으로 일해 줘요.</p>
+  <div class="skill-list">
+    <article class="skill-row">
+      <div><code class="sk-name">/slides-in-html</code><span class="sk-since">2026.08부터</span></div>
+      <p class="sk-what">기획서나 보고서를 주면 브라우저에서 바로 열고 고칠 수 있는 HTML 슬라이드 한 장으로 만들어 줘요. 글꼴을 파일 안에 넣어 둬서 어디서 열어도 안 깨지고, 글자가 잘 보이는지도 알아서 검사해요.</p>
+      <div class="sk-use"><span class="label">이렇게 써요</span>발표 자료가 필요할 때마다 꺼내요. 이 스킬로 빛나는 인재 아카데미에서 대상을 받았어요.<div class="tags"><a href="#history">대상 수상</a></div></div>
+    </article>
+    <article class="skill-row">
+      <div><code class="sk-name">/vibe-spec</code><span class="sk-since">2026.09부터</span></div>
+      <p class="sk-what">뭘 만들지 아직 흐릿할 때 써요. 쉬운 질문으로 하나씩 물어보면서 요구사항을 채우고, 다 채워지면 단계별 개발 지도랑 단계마다 AI에 바로 올릴 시작 파일을 만들어 줘요.</p>
+      <div class="sk-use"><span class="label">이렇게 써요</span>새로 뭔가 만들기 전에 제일 먼저 꺼내요. 친구들이랑 쓸 발로란트 경매 시스템, 동기들 온라인 캠퍼스를 이걸로 시작했어요.<div class="tags"><span>APU 온라인 캠퍼스</span><span>발로란트 경매 시스템</span></div></div>
+    </article>
+    <article class="skill-row">
+      <div><code class="sk-name">/steam-game-notion-post</code><span class="sk-since">2026.11부터</span></div>
+      <p class="sk-what">게임 이름이랑 스팀 링크만 주면, 노션에 있는 스팀 게임 블로그에 추천 글을 쓰고 비공개 검수 노트도 같이 남겨요. 가격, 출시일, 한국어 지원은 스팀에서 직접 확인하고, 확인 못 한 건 "미공개"로 둬요.</p>
+      <div class="sk-use"><span class="label">이렇게 써요</span>매일 낮 12시 반에 예약 작업으로 돌아가요. 친구들이랑 같이 할 인디 게임을 하루에 하나씩 찾아서 올려요.<div class="tags"><span>노션 스팀 게임 블로그</span></div></div>
+    </article>
+    <article class="skill-row">
+      <div><code class="sk-name">/youtube-whsskrlsp</code><span class="sk-since">2026.12부터</span></div>
+      <p class="sk-what">유튜브 링크 하나만 주면 영상을 한국어 요약 페이지 한 장으로 만들어 줘요. 세 줄 요약, 누르면 그 장면으로 가는 시간 링크, 흐름을 보여 주는 그림이 들어가고, 중요한 숫자나 주장은 웹에서 확인해서 "확인됨"인지 "확인 필요"인지 붙여 둬요. 자막이 없으면 음성을 직접 받아 적어요.</p>
+      <div class="sk-use"><span class="label">이렇게 써요</span>한 시간짜리 강연을 다 볼 시간이 없을 때 써요. 바쁠 땐 강조한 부분만 남겨서 훑고, 듣기 버튼으로 귀로도 들어요. 누구나 설치할 수 있게 GitHub에 공개해 뒀어요.<div class="tags"><a href="https://github.com/HyeokjaeMoon/youtube-whsskrlsp">GitHub</a><a href="https://htmlpreview.github.io/?https://github.com/HyeokjaeMoon/youtube-whsskrlsp/blob/main/skills/youtube-whsskrlsp/samples/preview.html">샘플 요약 보기</a></div></div>
+    </article>
+    <article class="skill-row">
+      <div><code class="sk-name">/browser-game-brief</code><span class="sk-since">2026.12부터</span></div>
+      <p class="sk-what">브라우저 3D 게임 아이디어를 주면 기획서, 시작용 프로젝트 파일, AI한테 줄 지시문, 결과 화면만 보고 채점하는 AI 설정까지 한 폴더로 만들어 줘요.</p>
+      <div class="sk-use"><span class="label">이렇게 써요</span>게임을 새로 시작할 때 써요. Stack Overrun이랑 보스전도 이 방식으로 시작했어요.<div class="tags"><a href="cases/stack-overrun.html">Stack Overrun</a><a href="cases/fog-forest-boss.html">안개 숲의 보스전</a></div></div>
+    </article>
+    <article class="skill-row">
+      <div><code class="sk-name">/ai-portfolio-site</code><span class="sk-since">2026.12부터</span></div>
+      <p class="sk-what">만든 것들을 모으고, AI가 알 수 없는 고민은 저한테 물어봐서 이런 포트폴리오 사이트로 만들어 올려 줘요. 모르는 칸은 지어내지 않고 비워 둬요.</p>
+      <div class="sk-use"><span class="label">이렇게 써요</span>지금 보고 계신 이 사이트가 이걸로 만든 거예요. 새로 만든 게 생기면 이걸로 추가해요.<div class="tags"><a href="#top">이 사이트</a></div></div>
+    </article>
   </div>
 </section>
+</div>
 
-<section id="about">
-  <div class="sec-head"><h2 class="sec">저는요</h2></div>
-  <div class="about">
-    <div class="card">
+<section id="history" class="section band">
+<div class="wrap">
+  <p class="eyebrow">Timeline</p>
+  <div class="section-head"><h2>걸어온 길</h2><p>일본어로 시작해서 AI까지 왔어요. 학교, 상, 자격증까지 한 줄로 모았어요</p></div>
+  <div class="career">
+    <div class="career-item now"><span class="career-period">2026.10 – 지금</span><div><h3>KDT AI 캠퍼스 · AI 엔지니어 과정</h3><p>현대 AI 캠퍼스에서 수강하고 있어요. 혼자 AI로 만들던 걸 제대로 배우는 중이에요.</p></div><span class="career-tag">지금 하는 중</span></div>
+    <div class="career-item award"><span class="career-period">2026.08</span><div><h3>빛나는 인재 아카데미 AI 취업 역량 강화 과정</h3><p>제주더큰내일센터 주관. 직접 만든 Claude 스킬 Slides-in-Html로 받았어요.</p></div><span class="career-tag">대상</span></div>
+    <div class="career-item minor"><span class="career-period">2026.05</span><div><h3>그래픽기술자격(GTQ) 1급</h3><p>한국생산성본부</p></div><span class="career-tag">자격증</span></div>
+    <div class="career-item minor"><span class="career-period">2026.03</span><div><h3>TOEIC 955 · TOEIC Speaking IH</h3><p>영어로 회의할 정도는 돼요</p></div><span class="career-tag">어학</span></div>
+    <div class="career-item"><span class="career-period">2020.04 – 2026.03</span><div><h3>리츠메이칸 아시아 태평양 대학교(APU) 국제경영학부 졸업</h3><p>일본 벳푸에 있는 학교예요. 중간에 군 복무로 휴학했어요.</p></div><span class="career-tag">학력</span></div>
+    <div class="career-item minor"><span class="career-period">2025.09</span><div><h3>컴퓨터활용능력 2급</h3><p>대한상공회의소</p></div><span class="career-tag">자격증</span></div>
+    <div class="career-item"><span class="career-period">2022.05 – 2023.11</span><div><h3>군 복무, 만기 전역</h3></div><span class="career-tag">병역</span></div>
+    <div class="career-item"><span class="career-period">2017.03 – 2020.02</span><div><h3>제주외국어고등학교 일본어과 졸업</h3></div><span class="career-tag">학력</span></div>
+  </div>
+</div>
+</section>
+
+<div class="wrap">
+<section id="about" class="section">
+  <div class="about-grid">
+    <div class="bio">
+      <p class="eyebrow">About</p>
+      <h2>저는요</h2>
       <p>외고에서 일본어를 배웠고, 일본 리츠메이칸 아시아 태평양 대학교(APU)에서 국제경영을 공부해 올해 졸업했어요. 코딩은 따로 배운 적이 없었고, 지금은 KDT AI 캠퍼스에서 AI 엔지니어 과정을 듣고 있어요.</p>
       <p>대신 AI(Claude Code)한테 일을 맡기는 방법을 꽤 오래 붙잡고 있었어요. 제가 쓰는 건 코드가 아니라 기획서랑 "이렇게 보이면 실패"라는 기준, 결과를 어떤 순서로 확인할지 같은 것들이에요. 만드는 건 AI가 하고, 뭘 남기고 뭘 버릴지는 제가 정해요.</p>
-      <p style="margin:0">그렇게 어릴 때 꿈꾸던 게임도 만들고, 귀찮던 일을 대신해 주는 도구도 만들었어요. 브라우저 3D 게임, 수업에 쓴 웹앱, 강의 녹음을 받아 적는 프로그램, 같은 일 두 번 하기 싫어서 만든 Claude 스킬 같은 것들이요.</p>
+      <p>그렇게 어릴 때 꿈꾸던 게임도 만들고, 귀찮던 일을 대신해 주는 도구도 만들었어요. 브라우저 3D 게임, 수업에 쓴 웹앱, 강의 녹음을 받아 적는 프로그램, 같은 일 두 번 하기 싫어서 만든 Claude 스킬 같은 것들이요.</p>
     </div>
-    <div class="card">
-      <ul class="facts">
-        <li><span>지금</span><span>KDT AI 캠퍼스 AI 엔지니어 과정 수강 중</span></li>
-        <li><span>학력</span><span>APU 국제경영학부 졸업 (2026.03)<br>제주외국어고 일본어과 졸업</span></li>
-        <li><span>언어</span><span>영어 비즈니스 회화 (TOEIC 955 · Speaking IH)<br>일본어 문서 작업</span></li>
-        <li><span>수상</span><span>Slides-in-Html, 빛나는 인재 아카데미 대상 (2026.08)</span></li>
-        <li><span>자격</span><span>그래픽기술자격(GTQ) 1급 · 컴퓨터활용능력 2급</span></li>
-        <li><span>도구</span><span>Claude Code · Claude · Gemini · Tripo · PixelLab · Playwright · three.js</span></li>
-      </ul>
-    </div>
-  </div>
-  <div class="steps4">
-    <div class="step4"><b>01</b><h3>뭘 원하는지부터 물어봐요</h3><p>누가 왜 쓰는지 먼저 정리하고, 이번엔 안 만들 것도 미리 정해 둬요.</p></div>
-    <div class="step4"><b>02</b><h3>실패 기준을 글로 써 둬요</h3><p>"게임처럼 보이면 실패"처럼, 화면만 보고도 판단할 수 있게요.</p></div>
-    <div class="step4"><b>03</b><h3>만드는 AI, 보는 AI를 따로 둬요</h3><p>코드는 안 보고 결과 화면만 보는 AI한테 점수를 받아요.</p></div>
-    <div class="step4"><b>04</b><h3>언제 멈출지 정해 둬요</h3><p>몇 번 돌리고 멈출지 미리 정하고, 못 넘은 점수도 그대로 적어 둬요.</p></div>
+    <dl class="facts">
+      <div><dt>지금</dt><dd>KDT AI 캠퍼스 AI 엔지니어 과정 수강 중</dd></div>
+      <div><dt>학력</dt><dd>APU 국제경영학부 졸업 (2026.03)<br>제주외국어고 일본어과 졸업</dd></div>
+      <div><dt>언어</dt><dd>영어 비즈니스 회화 (TOEIC 955 · Speaking IH)<br>일본어 문서 작업</dd></div>
+      <div><dt>수상</dt><dd>Slides-in-Html, 빛나는 인재 아카데미 대상 (2026.08)</dd></div>
+      <div><dt>자격</dt><dd>그래픽기술자격(GTQ) 1급 · 컴퓨터활용능력 2급</dd></div>
+      <div><dt>도구</dt><dd><div class="tags"><span>Claude Code</span><span>Claude</span><span>Gemini</span><span>Tripo</span><span>PixelLab</span><span>Playwright</span><span>three.js</span></div></dd></div>
+    </dl>
   </div>
 </section>
 
-<section id="history">
-  <div class="sec-head"><h2 class="sec">걸어온 길</h2><span class="hand">일본어로 시작해서 AI까지 왔어요. 학교, 상, 자격증까지 한 줄로 모았어요</span></div>
-  <ol class="hist">
-    <li class="now">
-      <span class="h-date mono">2026.10 – 지금</span>
-      <span class="h-dot" aria-hidden="true"></span>
-      <div class="h-body"><span class="h-tag">지금 하는 중</span><strong>KDT AI 캠퍼스 · AI 엔지니어 과정</strong><span class="muted">현대 AI 캠퍼스에서 수강하고 있어요. 혼자 AI로 만들던 걸 제대로 배우는 중이에요.</span></div>
-    </li>
-    <li class="award">
-      <span class="h-date mono">2026.08</span>
-      <span class="h-dot" aria-hidden="true"></span>
-      <div class="h-body"><span class="h-tag">대상</span><strong>빛나는 인재 아카데미 AI 취업 역량 강화 과정</strong><span class="muted">제주더큰내일센터 주관. 직접 만든 Claude 스킬 Slides-in-Html로 받았어요.</span></div>
-    </li>
-    <li class="small">
-      <span class="h-date mono">2026.05</span>
-      <span class="h-dot" aria-hidden="true"></span>
-      <div class="h-body"><span class="h-tag">자격증</span><strong>그래픽기술자격(GTQ) 1급</strong><span class="muted">한국생산성본부</span></div>
-    </li>
-    <li class="small">
-      <span class="h-date mono">2026.03</span>
-      <span class="h-dot" aria-hidden="true"></span>
-      <div class="h-body"><span class="h-tag">어학</span><strong>TOEIC 955 · TOEIC Speaking IH</strong><span class="muted">영어로 회의할 정도는 돼요</span></div>
-    </li>
-    <li>
-      <span class="h-date mono">2020.04 – 2026.03</span>
-      <span class="h-dot" aria-hidden="true"></span>
-      <div class="h-body"><strong>리츠메이칸 아시아 태평양 대학교(APU) 국제경영학부 졸업</strong><span class="muted">일본 벳푸에 있는 학교예요. 중간에 군 복무로 휴학했어요.</span></div>
-    </li>
-    <li class="small">
-      <span class="h-date mono">2025.09</span>
-      <span class="h-dot" aria-hidden="true"></span>
-      <div class="h-body"><span class="h-tag">자격증</span><strong>컴퓨터활용능력 2급</strong><span class="muted">대한상공회의소</span></div>
-    </li>
-    <li>
-      <span class="h-date mono">2022.05 – 2023.11</span>
-      <span class="h-dot" aria-hidden="true"></span>
-      <div class="h-body"><strong>군 복무, 만기 전역</strong></div>
-    </li>
-    <li>
-      <span class="h-date mono">2017.03 – 2020.02</span>
-      <span class="h-dot" aria-hidden="true"></span>
-      <div class="h-body"><strong>제주외국어고등학교 일본어과 졸업</strong></div>
-    </li>
-  </ol>
-</section>
-
-<section id="work">
-  <div class="sec-head"><h2 class="sec">제일 오래 붙잡고 있던 것들</h2></div>
-
-  <article class="case card lift">
-    <span class="sticker" style="top:-16px;right:32px;transform:rotate(4deg)">갈림길 5개!</span>
-    <div class="media">
-      <img src="assets/img/boss-03-fight.jpg" alt="안개 낀 숲속 공터에서 대검을 든 플레이어가 미늘창을 든 이끼 갑옷 기사와 싸우는 장면" loading="lazy">
-      <span class="tape" style="top:8px;left:32px;width:80px;height:22px;transform:rotate(-8deg)"></span>
-    </div>
-    <div class="body">
-      <div class="badges"><span class="badge why">01 꿈</span><span class="badge fill">Claude Code</span><span class="badge tint">Tripo · Mixamo</span><span class="badge line">2026.12</span></div>
-      <h3>안개 숲의 보스전</h3>
-      <p>브라우저에서 돌아가는 3인칭 보스전이에요. AI가 만들고, 결과 화면만 보는 다른 AI가 11개 부분을 네 번씩 채점했어요.</p>
-      <div class="cross"><s>판정 타이밍만 계속 만지기</s><span aria-hidden="true" style="color:var(--green-ink)">→</span><b>알고 보니 동작이 90° 돌아가 있었어요</b></div>
-      <div class="minis"><div><b>11</b><span>시스템</span></div><div><b>46</b><span>비평 보고서</span></div><div><b>0</b><span>콘솔 에러</span></div></div>
-      <div class="links"><a href="cases/fog-forest-boss.html">고민 과정 보기 →</a><a href="https://hyeokjaemoon.github.io/fog-forest-boss/">플레이</a><a href="https://github.com/HyeokjaeMoon/fog-forest-boss">소스</a></div>
-    </div>
-  </article>
-
-  <article class="case card lift">
-    <span class="sticker" style="top:-16px;right:32px;transform:rotate(3deg)">열린 갈림길 1개</span>
-    <div class="media">
-      <img src="assets/img/stack-combat.jpg" alt="회로판 위에서 작은 로봇이 몰려오는 버그 무리에게 탄을 쏘는 픽셀 게임 화면" loading="lazy">
-      <span class="tape" style="bottom:8px;right:30px;width:80px;height:22px;transform:rotate(-8deg)"></span>
-    </div>
-    <div class="body">
-      <div class="badges"><span class="badge why">01 꿈</span><span class="badge fill">Claude Code</span><span class="badge tint">WebGL2</span><span class="badge line">2026.12</span></div>
-      <h3>Stack Overrun</h3>
-      <p>몰려오는 버그를 코드 블록으로 짠 무기로 막아 내는 픽셀 게임이에요. 그림도 소리도 전부 코드로 만들었고, 한국어·영어·일본어로 할 수 있어요.</p>
-      <div class="cross"><s>1.5배 확대 픽셀</s><span aria-hidden="true" style="color:var(--green-ink)">→</span><b>실패 기준에 걸려서 2배로 되돌렸어요</b></div>
-      <div class="minis"><div><b>84</b><span>비평 기록</span></div><div><b>0</b><span>외부 그림·소리 파일</span></div><div><b>3</b><span>지원 언어</span></div></div>
-      <div class="links"><a href="cases/stack-overrun.html">고민 과정 보기 →</a><a href="https://hyeokjaemoon.github.io/stack-overrun/">플레이</a><a href="https://github.com/HyeokjaeMoon/stack-overrun">소스와 점수표</a></div>
-    </div>
-  </article>
-
-  <article class="case card lift">
-    <span class="sticker" style="top:-16px;left:32px;transform:rotate(-4deg)">대상 수상</span>
-    <div class="media">
-      <div class="mock" role="img" aria-label="크림색 바탕의 발표 슬라이드 예시 그림">
-        <div class="t">2026 하반기 사업 제안</div>
-        <div><div class="l g"></div><div class="l"></div><div class="l" style="width:80%"></div><div class="l" style="width:60%"></div></div>
-        <div><div class="big">+38%</div><div class="l" style="width:70%"></div></div>
-      </div>
-    </div>
-    <div class="body">
-      <div class="badges"><span class="badge why">03 있으면 좋을 것</span><span class="badge fill">Claude Skill</span><span class="badge line">2026.08</span></div>
-      <h3>Slides-in-Html</h3>
-      <p>기획서나 보고서를 브라우저에서 바로 고칠 수 있는 HTML 슬라이드로 바꿔 주는 Claude 스킬이에요. 글꼴을 파일 안에 넣어 둬서 어디서 열어도 안 깨져요.</p>
-      <div class="cross"><s>매번 슬라이드 새로 부탁하기</s><span aria-hidden="true" style="color:var(--green-ink)">→</span><b>규칙을 스킬로 묶어 두기</b></div>
-      <p class="mono" style="font-size:13px">2026 제주더큰내일센터 빛나는 인재 아카데미 AI 취업 역량 강화 과정 · 대상</p>
-    </div>
-  </article>
-</section>
-
-<section id="skills">
-  <div class="sec-head"><h2 class="sec">만들어서 쓰는 Claude 스킬</h2><span class="hand">같은 설명을 두 번 하기 싫어서 만들었어요</span></div>
-  <p class="sk-intro">Claude 스킬은 자주 하는 일을 순서와 규칙까지 묶어 둔 설명서예요. 한 번 만들어 두면 이름만 불러도 매번 같은 방식으로 일해 줘요.</p>
-  <div class="skill-grid">
-    <article class="skill">
-      <div class="sk-top"><code class="sk-name">/slides-in-html</code><span class="sk-since mono">2026.08부터</span></div>
-      <p class="sk-what">기획서나 보고서를 주면 브라우저에서 바로 열고 고칠 수 있는 HTML 슬라이드 한 장으로 만들어 줘요. 글꼴을 파일 안에 넣어 둬서 어디서 열어도 안 깨지고, 글자가 잘 보이는지도 알아서 검사해요.</p>
-      <p class="sk-use"><span class="hand">이렇게 써요</span>발표 자료가 필요할 때마다 꺼내요. 이 스킬로 빛나는 인재 아카데미에서 대상을 받았어요.</p>
-      <div class="o-chips"><a href="#history">대상 수상</a></div>
-    </article>
-    <article class="skill">
-      <div class="sk-top"><code class="sk-name">/vibe-spec</code><span class="sk-since mono">2026.09부터</span></div>
-      <p class="sk-what">뭘 만들지 아직 흐릿할 때 써요. 쉬운 질문으로 하나씩 물어보면서 요구사항을 채우고, 다 채워지면 단계별 개발 지도랑 단계마다 AI에 바로 올릴 시작 파일을 만들어 줘요.</p>
-      <p class="sk-use"><span class="hand">이렇게 써요</span>새로 뭔가 만들기 전에 제일 먼저 꺼내요. 친구들이랑 쓸 발로란트 경매 시스템, 동기들 온라인 캠퍼스를 이걸로 시작했어요.</p>
-      <div class="o-chips"><span>APU 온라인 캠퍼스</span><span>발로란트 경매 시스템</span></div>
-    </article>
-    <article class="skill">
-      <div class="sk-top"><code class="sk-name">/steam-game-notion-post</code><span class="sk-since mono">2026.11부터</span></div>
-      <p class="sk-what">게임 이름이랑 스팀 링크만 주면, 노션에 있는 스팀 게임 블로그에 추천 글을 쓰고 비공개 검수 노트도 같이 남겨요. 가격, 출시일, 한국어 지원은 스팀에서 직접 확인하고, 확인 못 한 건 "미공개"로 둬요.</p>
-      <p class="sk-use"><span class="hand">이렇게 써요</span>매일 낮 12시 반에 예약 작업으로 돌아가요. 친구들이랑 같이 할 인디 게임을 하루에 하나씩 찾아서 올려요.</p>
-      <div class="o-chips"><span>노션 스팀 게임 블로그</span></div>
-    </article>
-    <article class="skill">
-      <div class="sk-top"><code class="sk-name">/youtube-whsskrlsp</code><span class="sk-since mono">2026.12부터</span></div>
-      <p class="sk-what">유튜브 링크 하나만 주면 영상을 한국어 요약 페이지 한 장으로 만들어 줘요. 세 줄 요약, 누르면 그 장면으로 가는 시간 링크, 흐름을 보여 주는 그림이 들어가고, 중요한 숫자나 주장은 웹에서 확인해서 "확인됨"인지 "확인 필요"인지 붙여 둬요. 자막이 없으면 음성을 직접 받아 적어요.</p>
-      <p class="sk-use"><span class="hand">이렇게 써요</span>한 시간짜리 강연을 다 볼 시간이 없을 때 써요. 바쁠 땐 강조한 부분만 남겨서 훑고, 듣기 버튼으로 귀로도 들어요. 누구나 설치할 수 있게 GitHub에 공개해 뒀어요.</p>
-      <div class="o-chips"><a href="https://github.com/HyeokjaeMoon/youtube-whsskrlsp">GitHub</a><a href="https://htmlpreview.github.io/?https://github.com/HyeokjaeMoon/youtube-whsskrlsp/blob/main/skills/youtube-whsskrlsp/samples/preview.html">샘플 요약 보기</a></div>
-    </article>
-    <article class="skill">
-      <div class="sk-top"><code class="sk-name">/browser-game-brief</code><span class="sk-since mono">2026.12부터</span></div>
-      <p class="sk-what">브라우저 3D 게임 아이디어를 주면 기획서, 시작용 프로젝트 파일, AI한테 줄 지시문, 결과 화면만 보고 채점하는 AI 설정까지 한 폴더로 만들어 줘요.</p>
-      <p class="sk-use"><span class="hand">이렇게 써요</span>게임을 새로 시작할 때 써요. Stack Overrun이랑 보스전도 이 방식으로 시작했어요.</p>
-      <div class="o-chips"><a href="cases/stack-overrun.html">Stack Overrun</a><a href="cases/fog-forest-boss.html">안개 숲의 보스전</a></div>
-    </article>
-    <article class="skill">
-      <div class="sk-top"><code class="sk-name">/ai-portfolio-site</code><span class="sk-since mono">2026.12부터</span></div>
-      <p class="sk-what">만든 것들을 모으고, AI가 알 수 없는 고민은 저한테 물어봐서 이런 포트폴리오 사이트로 만들어 올려 줘요. 모르는 칸은 지어내지 않고 비워 둬요.</p>
-      <p class="sk-use"><span class="hand">이렇게 써요</span>지금 보고 계신 이 사이트가 이걸로 만든 거예요. 새로 만든 게 생기면 이걸로 추가해요.</p>
-      <div class="o-chips"><a href="#top">이 사이트</a></div>
-    </article>
+<section class="section" style="padding-top:0" aria-labelledby="more-h">
+  <p class="eyebrow">More</p>
+  <div class="section-head"><h2 id="more-h">이것저것 만든 것들</h2></div>
+  <div class="resource-list">
+    <a href="#skills"><strong>Slides-in-Html</strong><span class="d">기획서나 보고서를 브라우저에서 바로 고칠 수 있는 HTML 슬라이드로 바꿔 주는 Claude 스킬이에요. 글꼴을 파일 안에 넣어 둬서 어디서 열어도 안 깨져요.</span><span class="k">Claude Skill · 대상</span><span class="go" aria-hidden="true">→</span></a>
+    <a href="https://github.com/HyeokjaeMoon/spring-leather-workshop"><strong>봄빛 가죽공방</strong><span class="d">카드지갑을 재단부터 마감까지 직접 만들어 보는 힐링 게임</span><span class="k">웹게임 · GitHub</span><span class="go" aria-hidden="true">→</span></a>
+    <a href="https://github.com/Randevu123/handwriting-font-maker"><strong>손글씨 폰트 메이커</strong><span class="d">손글씨 사진으로 내 글꼴을 만들어요. 사진은 밖으로 안 나가요</span><span class="k">Electron · GitHub</span><span class="go" aria-hidden="true">→</span></a>
+    <a href="https://github.com/Randevu123/stardew-autofishing"><strong>스타듀 밸리 자동 낚시</strong><span class="d">던지고 잡는 걸 알아서 반복해 주는 개인용 모드</span><span class="k">C# 모드 · GitHub</span><span class="go" aria-hidden="true">→</span></a>
+    <div><strong>강의 녹음 전사 프로그램</strong><span class="d">조용한 구간은 건너뛰고, 꺼져도 멈춘 데부터 이어서 받아 적어요</span><span class="k">Python · Whisper</span><span></span></div>
+    <div><strong>숲속의 꼬마 마녀</strong><span class="d">Gemini랑 정한 결정 20개로 시작한 포션 만들기 게임</span><span class="k">Claude Code · PixelLab</span><span></span></div>
+    <div><strong>APU 온라인 캠퍼스</strong><span class="d">졸업한 동기들이 모여서 특강 듣는 온라인 캠퍼스</span><span class="k">웹앱 · 6단계 계획</span><span></span></div>
+    <a href="#skills"><strong>그 밖의 Claude 스킬</strong><span class="d">공부 노트, 코드 그림 설명, 대화 인수인계 같은 것도 만들어 써요</span><span class="k">위 스킬 칸 보기</span><span class="go" aria-hidden="true">→</span></a>
   </div>
 </section>
+</div>
 
-<section>
-  <div class="sec-head"><h2 class="sec" style="font-size:22px">이것저것 만든 것들</h2></div>
-  <div class="arch-grid">
-    <a class="arch lift" href="https://github.com/HyeokjaeMoon/spring-leather-workshop"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16v12H4zM8 7V5h8v2M4 12h16"/></svg></span><span class="tx"><strong>봄빛 가죽공방</strong><span class="d">카드지갑을 재단부터 마감까지 직접 만들어 보는 힐링 게임</span><span class="k">웹게임 · GitHub</span></span></a>
-    <a class="arch lift" href="https://github.com/Randevu123/handwriting-font-maker"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16zM14 6l3 3"/></svg></span><span class="tx"><strong>손글씨 폰트 메이커</strong><span class="d">손글씨 사진으로 내 글꼴을 만들어요. 사진은 밖으로 안 나가요</span><span class="k">Electron · GitHub</span></span></a>
-    <a class="arch lift" href="https://github.com/Randevu123/stardew-autofishing"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3v10a5 5 0 0 0 10 0M15 13l3-3M5 3l14 0"/></svg></span><span class="tx"><strong>스타듀 밸리 자동 낚시</strong><span class="d">던지고 잡는 걸 알아서 반복해 주는 개인용 모드</span><span class="k">C# 모드 · GitHub</span></span></a>
-    <div class="arch"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span><span class="tx"><strong>강의 녹음 전사 프로그램</strong><span class="d">조용한 구간은 건너뛰고, 꺼져도 멈춘 데부터 이어서 받아 적어요</span><span class="k">Python · Whisper</span></span></div>
-    <div class="arch"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2 5 5 .5-4 3.5 1.5 5L12 14l-4.5 3 1.5-5-4-3.5L10 8z"/></svg></span><span class="tx"><strong>숲속의 꼬마 마녀</strong><span class="d">Gemini랑 정한 결정 20개로 시작한 포션 만들기 게임</span><span class="k">Claude Code · PixelLab</span></span></div>
-    <div class="arch"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg></span><span class="tx"><strong>APU 온라인 캠퍼스</strong><span class="d">졸업한 동기들이 모여서 특강 듣는 온라인 캠퍼스</span><span class="k">웹앱 · 6단계 계획</span></span></div>
-    <a class="arch lift" href="#skills"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4zM8 9h8M8 13h8M8 17h5"/></svg></span><span class="tx"><strong>그 밖의 Claude 스킬</strong><span class="d">공부 노트, 코드 그림 설명, 대화 인수인계 같은 것도 만들어 써요</span><span class="k">위 스킬 칸 보기</span></span></a>
-  </div>
-</section>
-
-<section id="contact" style="padding-bottom:0">
-  <div class="contact">
-    <svg class="spk" aria-hidden="true" width="26" height="26" viewBox="0 0 24 24"><path class="twinkle" d="M12 2 L14 10 L22 12 L14 14 L12 22 L10 14 L2 12 L10 10 Z" fill="currentColor"/></svg>
+<section id="contact" class="contact-section">
+  <div class="wrap contact-inner">
     <div>
+      <p class="eyebrow">Contact</p>
       <h2>같이 만들어 볼 게 있으면 연락 주세요</h2>
-      <a class="mail lift" href="mailto:hyeokjaemoon@gmail.com">hyeokjaemoon@gmail.com</a>
+    </div>
+    <div class="contact-actions">
+      <a class="mail" href="mailto:hyeokjaemoon@gmail.com">hyeokjaemoon@gmail.com</a>
       <a class="gh" href="https://github.com/HyeokjaeMoon">GitHub →</a>
     </div>
-    <button class="bulb" type="button" aria-pressed="false" aria-label="전구 켜기">
-      <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg>
-    </button>
   </div>
 </section>
 </main>
 
-<footer>
-  <p class="foot" data-foot="머릿속에 있던 걸 하나씩 꺼내는 중이에요.">머릿속에 있던 걸 하나씩 꺼내는 중이에요.</p>
-  <p class="foot" style="font-family:var(--mono);font-size:13px;padding-top:0">© 2026 문혁재 · <a href="legacy/">이전 사이트</a></p>
+<footer class="wrap footer">
+  <div><strong>문혁재</strong><span>머릿속에 있던 걸 하나씩 꺼내는 중이에요.</span></div>
+  <div>© 2026 문혁재 · <a href="legacy/">이전 사이트</a> · <a href="#top">맨 위로 ↑</a></div>
 </footer>
-</div>
+<div class="reading-progress" aria-hidden="true"></div>
 </body>
 </html>
