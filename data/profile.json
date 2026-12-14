@@ -1,7 +1,7 @@
 {
   "name": "문혁재",
   "name_en": "MOON Hyeokjae",
-  "tagline": "코드는 AI가 쓰고, 무엇을 왜 만들지는 제가 정합니다.",
+  "tagline": "상상만 하던 것을, 이제 AI로 만듭니다.",
   "role": "[원하는 역할: 확인 필요]",
   "education": "리츠메이칸 아시아 태평양 대학교 국제경영학부 졸업 (2026.03)",
   "languages": [
@@ -22,5 +22,14 @@
   "contact": {
     "email": "hyeokjaemoon@gmail.com",
     "github": "https://github.com/HyeokjaeMoon"
+  },
+  "how": "코드는 AI가 쓰고, 무엇을 왜 만들지는 제가 정합니다.",
+  "why": {
+    "statement": "상상력은 풍부했지만 능력, 지식, 시간이 부족해 만들지 못하던 것을 이제 AI로 만들 수 있으니, 상상을 현실로 만드는 작업을 하고 있다.",
+    "origins": [
+      "어릴 때부터 꿈꾸던 것",
+      "살면서 불편했던 것",
+      "이게 있다면 더 좋을 텐데 싶은 것"
+    ]
   }
 }
