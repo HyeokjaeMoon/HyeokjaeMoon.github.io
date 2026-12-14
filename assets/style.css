@@ -239,6 +239,8 @@ a.node::after { content: "↓"; position: absolute; right: -6px; bottom: -6px; w
 .bars { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; height: 26px; }
 .bars i { display: block; border-radius: 4px; background: var(--slot); position: relative; overflow: hidden; }
 .bars i::after { content: ""; position: absolute; left: 0; bottom: 0; top: 0; width: var(--w); background: var(--green); opacity: .85; }
+.bars.one { grid-template-columns: 1fr; position: relative; }
+.bars.one::after { content: ""; position: absolute; left: 70%; top: -4px; bottom: -4px; border-left: 2px dashed var(--ink); }
 .goal { font-family: var(--mono); font-size: 13px; color: var(--muted); }
 .story { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
 .story > div { padding: 20px; border-radius: 20px; background: var(--surface); border: 1px solid var(--line); }
