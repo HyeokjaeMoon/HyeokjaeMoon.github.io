@@ -49,10 +49,10 @@
         });
         board.classList.toggle('revealed', revealed);
         countEl.textContent = '고름 ' + keep + ' · 버림 ' + drop;
-        revealBtn.textContent = revealed ? '내 선택 다시 보기' : '내가 실제로 고른 것';
+        revealBtn.textContent = revealed ? '내 선택으로 돌아가기' : '제가 고른 거 보기';
         if (revealed && touched) {
           verdict.hidden = false;
-          verdict.innerHTML = (match === opts.length ? '완전 같은 생각! ' : '나와 ') + match + '/' + opts.length + (match === opts.length ? '' : ' 같아요') +
+          verdict.innerHTML = (match === opts.length ? '저랑 똑같이 골랐네요! ' : '저랑 ') + match + '/' + opts.length + (match === opts.length ? '' : ' 같아요') +
             (match === opts.length ? ' <svg class="pop" width="44" height="22" viewBox="0 0 44 22" aria-hidden="true"><path class="twinkle" d="M6 2 L7.5 8 L13 9.5 L7.5 11 L6 17 L4.5 11 L-1 9.5 L4.5 8 Z" fill="var(--green)"/><path class="twinkle" d="M24 6 L25 10 L29 11 L25 12 L24 16 L23 12 L19 11 L23 10 Z" fill="var(--green)"/><path class="twinkle" d="M38 1 L39.5 7 L45 8.5 L39.5 10 L38 16 L36.5 10 L31 8.5 L36.5 7 Z" fill="var(--green)"/></svg>' : '');
         } else { verdict.hidden = true; }
       }
@@ -67,7 +67,7 @@
     if (bulb) bulb.addEventListener('click', function () {
       var on = bulb.classList.toggle('on');
       bulb.setAttribute('aria-pressed', on ? 'true' : 'false');
-      if (footLine) footLine.textContent = on ? '좋은 생각이 났다면, 위 주소로 보내 주세요.' : footLine.getAttribute('data-foot');
+      if (footLine) footLine.textContent = on ? '좋은 생각 나면 메일 주세요.' : footLine.getAttribute('data-foot');
     });
 
     // 갈림길 도장 → 영수증 출력

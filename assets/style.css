@@ -87,7 +87,7 @@ section { padding-bottom: 80px; }
 /* 이유(히어로) */
 .hero-why { align-items: center; padding: 24px 0 72px; }
 .why-text { flex: 1 1 520px; position: relative; display: flex; flex-direction: column; gap: 20px; }
-.hero-why h1 { margin: 0; font-size: clamp(38px, 6.4vw, 72px); line-height: 1.15; letter-spacing: -0.03em; }
+.hero-why h1 { margin: 0; font-size: clamp(34px, 5vw, 56px); line-height: 1.15; letter-spacing: -0.03em; }
 .dream { position: relative; white-space: nowrap; background: linear-gradient(transparent 62%, var(--tint) 62%); }
 .made { position: relative; white-space: nowrap; color: var(--green-ink); }
 .made::after { content: ""; position: absolute; left: 0; right: 0; bottom: -6px; height: 8px; border-radius: 4px; background: var(--green); opacity: .5; }
