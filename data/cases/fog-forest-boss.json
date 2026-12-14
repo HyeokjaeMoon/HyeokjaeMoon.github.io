@@ -1,0 +1,78 @@
+{
+  "slug": "fog-forest-boss",
+  "featured": true,
+  "title": "안개 숲의 보스전: 이끼 갑옷의 파수꾼",
+  "date": "2026-12",
+  "summary": "AI 에이전트가 브라우저 3D 보스전을 만들고, 사람은 기획·판정 기준·결정을 맡은 3일간의 1인 제작.",
+  "tags": [
+    "three.js",
+    "WebGPU",
+    "Playwright"
+  ],
+  "ai_tools": [
+    {
+      "name": "Claude Code",
+      "why": "구현·도구·문서화"
+    },
+    {
+      "name": "Tripo",
+      "why": "캐릭터 모델·리깅"
+    },
+    {
+      "name": "Mixamo",
+      "why": "사람 동작 데이터"
+    }
+  ],
+  "links": {
+    "live": "https://hyeokjaemoon.github.io/fog-forest-boss/",
+    "source": "https://github.com/HyeokjaeMoon/fog-forest-boss",
+    "making_of": "https://github.com/HyeokjaeMoon/fog-forest-boss/blob/main/portfolio/안개숲_보스전_제작기.md"
+  },
+  "why": "AI 코딩 에이전트에게 긴 시간 혼자 일을 맡기면 영화 같은 그래픽과 무겁고 공정한 전투를 어디까지 만들 수 있을까?",
+  "rules": [
+    "그래픽이 게임처럼 보이거나, 보스에게 이유 없이 맞았다고 느껴지면 실패",
+    "상용 게임 디자인 복제 금지"
+  ],
+  "crossroads": [
+    {
+      "question": "어디서 만들까",
+      "chose": "GPU 있는 내 PC에서 전부 로컬로",
+      "rejected": "클라우드 작업 공간",
+      "reason": "클라우드에 GPU가 없어 WebGPU 렌더·스크린샷 비평·60fps 측정이 불가능함을 확인"
+    },
+    {
+      "question": "캐릭터는 누가 만들까",
+      "chose": "캐릭터 4종과 동작만 3D 생성 AI",
+      "rejected": "외부 에셋 0",
+      "reason": "사람 모양 캐릭터의 모델·동작이 가장 어려운 부분"
+    },
+    {
+      "question": "무엇으로 판정할까",
+      "chose": "시각·전투 비평가 분리",
+      "rejected": "스크린샷 한 장으로 판정",
+      "reason": "손맛은 정지 화면으로 판정 불가"
+    },
+    {
+      "question": "언제 멈출까",
+      "chose": "7/10 + 주요 문제 0건, 또는 4라운드",
+      "rejected": "좋아질 때까지",
+      "reason": "열린 조건은 끝나지 않는다는 선례"
+    },
+    {
+      "question": "동작이 어색할 때",
+      "chose": "동작만 모션캡처로 교체",
+      "rejected": "판정 시각만 조정",
+      "reason": "원인은 동작 데이터의 품질"
+    }
+  ],
+  "numbers": {
+    "time_cost": [
+      "2026-12-07 ~ 12-09, 3일"
+    ],
+    "performance": [
+      "콘솔 에러 0 (자동 한 판)"
+    ],
+    "reception": []
+  },
+  "lesson": "보기 좋은 동작으로 바꾸는 것과 설계에 맞는 동작으로 바꾸는 것은 다르다."
+}

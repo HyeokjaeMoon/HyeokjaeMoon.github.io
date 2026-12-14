@@ -1,0 +1,26 @@
+{
+  "name": "문혁재",
+  "name_en": "MOON Hyeokjae",
+  "tagline": "코드는 AI가 쓰고, 무엇을 왜 만들지는 제가 정합니다.",
+  "role": "[원하는 역할: 확인 필요]",
+  "education": "리츠메이칸 아시아 태평양 대학교 국제경영학부 졸업 (2026.03)",
+  "languages": [
+    "영어 비즈니스 회화 (TOEIC 955, TOEIC Speaking IH)",
+    "일본어 문서 작업"
+  ],
+  "awards": [
+    {
+      "title": "2026 제주더큰내일센터 빛나는 인재 아카데미 AI 취업 역량 강화 과정 대상",
+      "work": "Slides-in-Html",
+      "date": "2026.08"
+    }
+  ],
+  "certs": [
+    "그래픽기술자격 1급 (2026.05)",
+    "컴퓨터활용능력 2급 (2025.09)"
+  ],
+  "contact": {
+    "email": "hyeokjaemoon@gmail.com",
+    "github": "https://github.com/HyeokjaeMoon"
+  }
+}

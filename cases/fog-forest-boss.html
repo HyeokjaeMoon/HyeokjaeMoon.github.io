@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>안개 숲의 보스전 · 고민 과정 · 문혁재</title>
+<meta name="description" content="AI 에이전트가 3D 보스전을 만들고, 사람은 기획·판정 기준·결정을 맡은 3일간의 기록.">
+<meta property="og:title" content="안개 숲의 보스전 · 고민 과정">
+<meta property="og:description" content="AI가 만들고 비평 AI가 채점한 보스전. 고른 것, 버린 것, 그 이유.">
+<meta property="og:image" content="https://hyeokjaemoon.github.io/assets/img/boss-03-fight.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Gaegu:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/site.js"></script>
+</head>
+<body>
+<div class="wrap narrow">
+
+<header class="top" style="padding-bottom:40px">
+  <a class="back" href="../index.html#work">← 전체 작업</a>
+  <button class="switch" type="button" role="switch" aria-checked="false" aria-label="다크 모드">
+    <span class="knob">
+      <svg class="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 4V2M12 22v-2M4.9 4.9 3.5 3.5M20.5 20.5l-1.4-1.4M4 12H2M22 12h-2M4.9 19.1l-1.4 1.4M20.5 3.5l-1.4 1.4M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z"/></svg>
+      <svg class="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </span>
+  </button>
+</header>
+
+<main>
+<div class="case-hero">
+  <div class="badges"><span class="badge fill">Claude Code</span><span class="badge tint">Tripo · Mixamo</span><span class="badge line">three.js · WebGPU</span><span class="badge line">2026.12.07 – 12.09</span></div>
+  <h1>안개 숲의 보스전: 이끼 갑옷의 파수꾼</h1>
+  <svg aria-hidden="true" width="220" height="14" viewBox="0 0 240 14" style="margin-top:-8px"><path class="draw" d="M2 9 C40 2 70 13 110 7 S190 3 238 8" fill="none" stroke="var(--green)" stroke-width="5" stroke-linecap="round"/></svg>
+  <p>AI 에이전트가 브라우저 3D 보스전을 만들고, 저는 기획·판정 기준·결정을 맡았습니다. 첫 문장은 실패 기준이었습니다. "그래픽이 게임처럼 보이거나, 보스에게 이유 없이 맞았다고 느껴지면 실패."</p>
+  <a class="summary-chip" href="#d0"><span>갈림길 5</span><span style="color:var(--green-ink)">버린 안까지 기록</span><span style="color:var(--green-ink)">↓ 바로 보기</span></a>
+  <div class="links"><a href="https://hyeokjaemoon.github.io/fog-forest-boss/">플레이 (WebGPU 지원 Chrome·Edge)</a><a href="https://github.com/HyeokjaeMoon/fog-forest-boss">소스와 지시문</a></div>
+</div>
+
+<div class="shot">
+  <div class="frame"><img src="../assets/img/boss-03-fight.jpg" alt="안개 낀 숲 공터에서 플레이어와 이끼 갑옷 기사가 싸우는 장면"></div>
+  <span class="tape" style="top:-10px;left:48px;width:110px;height:26px;transform:rotate(-7deg)"></span>
+  <span class="sticker" style="bottom:-18px;right:28px;transform:rotate(3deg)">3일 만에 배포</span>
+  <svg aria-hidden="true" width="34" height="34" viewBox="0 0 24 24" style="position:absolute;top:-16px;right:40px"><path class="twinkle" d="M12 2 L14 10 L22 12 L14 14 L12 22 L10 14 L2 12 L10 10 Z" fill="var(--green)"/></svg>
+</div>
+
+<section aria-label="숫자">
+  <div class="stats">
+    <div class="stat hl"><b>11</b><span>비평 루프로 다듬은 시스템</span></div>
+    <div class="stat"><b>46건</b><span>결과 화면만 보는 비평 AI의 보고서</span></div>
+    <div class="stat"><b>69건</b><span>3D 생성 AI(Tripo) 요청, 단계마다 승인</span></div>
+    <div class="stat"><b>0</b><span>처음부터 승리까지 자동 한 판의 콘솔 에러</span></div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-head"><h2 class="sec">왜 만들었나</h2></div>
+  <div class="quote">"AI 코딩 에이전트에게 긴 시간 혼자 일을 맡기면, 사람이 손대지 않고도 '영화 같은 그래픽 + 무겁고 공정한 전투'를 어디까지 만들 수 있을까?"<small>출발 질문 · 공개 저장소 jungle-trail, golden-line의 비평 루프 방식을 더 어려운 주제(사람 모양 캐릭터, 동작, 타격감)에 적용</small></div>
+</section>
+
+<section>
+  <div class="sec-head"><h2 class="sec">나와 AI의 분담</h2></div>
+  <div class="duo">
+    <div class="me"><div class="who"><i>나</i><span class="muted" style="font-size:14px">정하고, 고르고, 버린다</span></div>
+      <div class="chips"><span>기획</span><span>지시문 설계</span><span>실패 기준</span><span>비평 루프 설계</span><span>3D 에셋 승인</span><span>방향 결정</span><span>직접 플레이 검수</span></div></div>
+    <div class="ai"><div class="who"><i>AI</i><span style="font-size:14px;color:#a39f96">만들고, 재고, 채점한다</span></div>
+      <div class="chips"><span>Claude Code: 코드 약 5,000줄</span><span>측정·캡처 도구</span><span>문서화</span><span>비평 AI 2명: 시각 · 전투</span><span>Tripo: 모델·리깅</span><span>Mixamo: 사람 동작</span></div></div>
+  </div>
+</section>
+
+<section>
+  <div class="sec-head"><h2 class="sec">과정</h2><span class="hand">테두리 있는 칸은 갈림길로 이어져요</span></div>
+  <ol class="tl">
+    <li><span class="node me">나</span><span class="lab">질문과 실패 기준</span></li>
+    <li><a class="node me" href="#d0" aria-label="갈림길: 어디서 만들까">나</a><span class="lab">작업 환경 결정<small>갈림길</small></span></li>
+    <li><a class="node me" href="#d1" aria-label="갈림길: 캐릭터는 누가">나</a><span class="lab">에셋 규칙<small>갈림길</small></span></li>
+    <li><span class="node ai">AI</span><span class="lab">측정 도구 먼저</span></li>
+    <li><a class="node me" href="#d2" aria-label="갈림길: 무엇으로 판정할까">나</a><span class="lab">비평가 둘로 나눔<small>갈림길</small></span></li>
+    <li><span class="node ai">AI</span><span class="lab">11개 시스템 × 4라운드</span></li>
+    <li><a class="node me" href="#d3" aria-label="갈림길: 언제 멈출까">나</a><span class="lab">상한에서 멈춤<small>갈림길</small></span></li>
+    <li><a class="node me" href="#d4" aria-label="갈림길: 동작이 어색할 때">나</a><span class="lab">직접 플레이 후 동작 교체<small>갈림길</small></span></li>
+    <li><span class="node ai">AI</span><span class="lab">90° 원인 추적</span></li>
+  </ol>
+</section>
+
+<section>
+  <div class="sec-head"><h2 class="sec">갈림길에서 고른 것</h2><span class="hand">'고름' 칸을 누르면 도장이 찍히고, 아래 영수증이 출력돼요</span></div>
+
+  <div class="xr card" id="d0">
+    <div class="xr-head"><h3>어디서 만들까</h3><span class="badge line">내 결정</span></div>
+    <div class="xr-row">
+      <button class="pick" type="button" aria-pressed="false"><small>고름</small><strong>GPU 있는 내 PC에서 전부 로컬로</strong><span class="st" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></button>
+      <div class="drop"><small>버림</small><span>클라우드 작업 공간, 클라우드와 로컬 나눠 쓰기</span></div>
+    </div>
+    <p>클라우드 작업 공간에는 GPU가 없어 WebGPU 렌더링, 스크린샷 비평, 60fps 측정이 불가능하다는 것을 직접 확인했습니다. 나눠 쓰는 방식은 복잡도에 비해 얻는 게 없었습니다.</p>
+  </div>
+
+  <div class="xr card" id="d1">
+    <div class="xr-head"><h3>캐릭터는 누가 만들까</h3><span class="badge line">내 결정</span></div>
+    <div class="xr-row">
+      <button class="pick" type="button" aria-pressed="false"><small>고름</small><strong>캐릭터 4종과 동작만 3D 생성 AI, 나머지는 코드</strong><span class="st" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></button>
+      <div class="drop"><small>버림</small><span>외부 에셋 0, 캐릭터까지 전부 코드로</span></div>
+    </div>
+    <p>사람 모양 캐릭터의 모델과 애니메이션이 가장 어려운 부분이라 코드로는 비현실적이었습니다. 대신 지형, 나무, 안개, 이펙트, 소리, UI는 전부 코드로 만들었습니다.</p>
+  </div>
+
+  <div class="xr card" id="d2">
+    <div class="xr-head"><h3>무엇으로 판정할까</h3><span class="badge line">내 결정</span></div>
+    <div class="xr-row">
+      <button class="pick" type="button" aria-pressed="false"><small>고름</small><strong>시각 비평가와 전투 비평가로 분리</strong><span class="st" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></button>
+      <div class="drop"><small>버림</small><span>스크린샷 한 장으로 전부 판정</span></div>
+    </div>
+    <p>손맛은 정지 화면 한 장으로 판정할 수 없습니다. 전투는 연속 프레임과 이벤트 기록(JSON)으로 보게 했고, 두 비평가 모두 코드는 보지 않습니다.</p>
+  </div>
+
+  <div class="xr card" id="d3">
+    <div class="xr-head"><h3>언제 멈출까</h3><span class="badge line">내 결정</span></div>
+    <div class="xr-row">
+      <button class="pick" type="button" aria-pressed="false"><small>고름</small><strong>7/10 + 주요 문제 0건, 또는 4라운드</strong><span class="st" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></button>
+      <div class="drop"><small>버림</small><span>좋아질 때까지 계속</span></div>
+    </div>
+    <p>참고한 프로젝트가 "진짜처럼 보일 때까지"라는 열린 조건으로 돌다가 흐지부지 끝난 선례가 있었습니다. 실제로 이번에는 모든 시스템이 4라운드 상한에서 끝났습니다.</p>
+  </div>
+
+  <div class="xr card" id="d4">
+    <div class="xr-head"><h3>동작이 어색할 때</h3><span class="badge line">내 결정 · 규칙 변경</span></div>
+    <div class="xr-row">
+      <button class="pick" type="button" aria-pressed="false"><small>고름</small><strong>모델은 두고 동작만 모션캡처로 교체</strong><span class="st" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg></span></button>
+      <div class="drop"><small>버림</small><span>판정 시각만 계속 조정</span></div>
+    </div>
+    <p>배포 후 직접 해 보니 칼을 이상하게 쥐고 있었습니다. 원인은 버그가 아니라 동작 데이터의 품질이라고 판단했습니다. 처음 정한 에셋 규칙에서 벗어나는 결정이라 README에 이유와 범위를 적었습니다.</p>
+  </div>
+</section>
+
+<div class="receipt-wrap" aria-label="결정 영수증">
+  <div class="slot-bar" aria-hidden="true"></div>
+  <div class="paper" style="max-height:210px">
+    <div class="receipt">
+      <div class="c" style="font-weight:500;letter-spacing:.2em">결정 영수증</div>
+      <div class="c" style="font-size:13px;color:#6b675f">2026.12 · 안개 숲의 보스전</div>
+      <div class="c" style="font-size:13px;color:#6b675f;padding-top:8px" data-empty>위 '고름' 칸을 눌러 도장을 모으면 출력돼요</div>
+      <hr>
+      <div data-lines></div>
+      <hr>
+      <div style="display:flex;justify-content:space-between;font-weight:500"><span>도장</span><span data-stamps>0 / 5</span></div>
+      <div style="height:60px"></div>
+      <span class="decided" hidden>DECIDED</span>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="sec-head"><h2 class="sec">가장 오래 막힌 곳</h2><span class="hand">빗나가는 칼의 진짜 원인</span></div>
+  <div class="story">
+    <div><b>증상</b><p>동작을 바꾼 뒤에도 약공격 1타가 보스를 맞히지 못했고, 비평 점수는 3/10 그대로였습니다.</p></div>
+    <div><b>재는 도구부터</b><p>칼끝 경로를 몸 기준 각도·높이·속도로 30Hz 기록하는 도구를 AI에게 만들게 했습니다. 베기가 몸 정면이 아니라 옆을 지나고 있었습니다.</p></div>
+    <div><b>원인</b><p>3D 모델은 +X를, 모션캡처 원본은 +Z를 앞으로 봅니다. 뼈 회전은 맞췄지만 "어느 쪽이 앞인가"를 안 맞춰 모든 동작이 90° 돌아가 있었습니다.</p></div>
+    <div><b>결과</b><p>앞 방향부터 맞추자 약공격 1·2·3타, 강공격, 모아베기 전부 명중이 기록됐습니다. 콘솔 에러 0.</p></div>
+  </div>
+  <div class="quote" style="margin-top:16px">보기 좋은 동작으로 바꾸는 것과 설계에 맞는 동작으로 바꾸는 것은 다르다. 증상만 보고 판정 시각을 계속 고쳤다면 원인에 닿지 못했을 것이다.<small>제작기에 남긴 배운 점</small></div>
+</section>
+
+<section>
+  <div class="sec-head"><h2 class="sec">점수는 솔직하게</h2><span class="hand">7점에 닿은 시스템은 0개</span></div>
+  <div class="card" style="padding:24px">
+    <div class="scores" role="table" aria-label="시스템별 비평 점수, 라운드 1에서 4">
+      <div class="srow goal" role="row"><span role="columnheader">시스템</span><span role="columnheader">라운드 1 → 4 (막대 끝 = 10점)</span><span role="columnheader">r4</span></div>
+      <div class="srow" role="row"><span role="cell">지형과 숲</span><span class="bars" role="cell" aria-label="2, 3, 3, 3"><i style="--w:20%"></i><i style="--w:30%"></i><i style="--w:30%"></i><i style="--w:30%"></i></span><span class="mono" role="cell">3</span></div>
+      <div class="srow" role="row"><span role="cell">조명·안개</span><span class="bars" role="cell" aria-label="4, 4, 4, 4"><i style="--w:40%"></i><i style="--w:40%"></i><i style="--w:40%"></i><i style="--w:40%"></i></span><span class="mono" role="cell">4</span></div>
+      <div class="srow" role="row"><span role="cell">플레이어와 대검</span><span class="bars" role="cell" aria-label="3, 4, 4, 4"><i style="--w:30%"></i><i style="--w:40%"></i><i style="--w:40%"></i><i style="--w:40%"></i></span><span class="mono" role="cell">4</span></div>
+      <div class="srow" role="row"><span role="cell">대검 전투</span><span class="bars" role="cell" aria-label="3, 3, 3, 3"><i style="--w:30%"></i><i style="--w:30%"></i><i style="--w:30%"></i><i style="--w:30%"></i></span><span class="mono" role="cell">3</span></div>
+      <div class="srow" role="row"><span role="cell">보스 동작과 AI</span><span class="bars" role="cell" aria-label="2, 2, 2, 3"><i style="--w:20%"></i><i style="--w:20%"></i><i style="--w:20%"></i><i style="--w:30%"></i></span><span class="mono" role="cell">3</span></div>
+      <div class="srow" role="row"><span role="cell">UI와 흐름</span><span class="bars" role="cell" aria-label="4, 5, 5, 5"><i style="--w:40%"></i><i style="--w:50%"></i><i style="--w:50%"></i><i style="--w:50%"></i></span><span class="mono" role="cell">5</span></div>
+      <div class="srow" role="row"><span role="cell">후처리</span><span class="bars" role="cell" aria-label="4, 4.5, 5, 5"><i style="--w:40%"></i><i style="--w:45%"></i><i style="--w:50%"></i><i style="--w:50%"></i></span><span class="mono" role="cell">5</span></div>
+    </div>
+    <p style="margin:18px 0 0;font-size:15px;line-height:1.7">보고서를 되짚어 보니 점수가 멈춘 이유는 대부분 3D 생성 AI가 만든 동작 클립과 모델 형태의 한계였습니다. 코드로 고칠 수 있는 것과 없는 것의 경계가 드러났고, 그게 위의 마지막 갈림길로 이어졌습니다. 채점한 10개 시스템 중 7개만 추렸고, 전체 표는 저장소의 제작기에 있습니다.</p>
+  </div>
+</section>
+
+<section>
+  <div class="sec-head"><h2 class="sec">전과 후</h2></div>
+  <div class="gallery">
+    <figure><img src="../assets/img/boss-10-env-before-after.jpg" alt="지형과 숲 시스템의 1라운드 화면과 마지막 라운드 화면 비교" loading="lazy"><figcaption>지형과 숲: 바위가 면마다 평평하게 칠해지던 원인(꼭짓점 미공유)을 찾아 고친 전후</figcaption></figure>
+    <figure><img src="../assets/img/boss-11-post-before-after.jpg" alt="후처리 적용 전후 화면 비교" loading="lazy"><figcaption>후처리: 화면 위쪽을 덮던 우유색 베일을 걷고 두 단계 피사계심도를 넣은 전후</figcaption></figure>
+    <figure><img src="../assets/img/boss-06-forest-sun.jpg" alt="햇빛이 안개 사이로 비치는 숲 풍경" loading="lazy"><figcaption>나무, 풀, 안개, 빛줄기는 외부 파일 없이 전부 코드로 만들었습니다</figcaption></figure>
+  </div>
+</section>
+
+<section>
+  <div class="card" style="padding:24px">
+    <span class="hand" style="font-size:22px;color:var(--green-ink)">일부러 안 한 것, 못 한 것</span>
+    <ul style="margin:10px 0 0;padding-left:20px;font-size:15px;line-height:1.8">
+      <li>상용 게임의 캐릭터와 기술 이름은 쓰지 않았습니다. 보스는 오리지널입니다.</li>
+      <li>목표 GPU(RTX 3060)가 없어 노트북 내장 GPU로 대신 측정했고, 그 사실을 README에 적었습니다.</li>
+      <li>동작 교체 뒤에는 비평가 재채점을 하지 않았습니다. 그래서 위 점수는 4라운드 기준 그대로입니다.</li>
+    </ul>
+  </div>
+</section>
+
+<nav class="next" aria-label="다른 페이지">
+  <a class="back" href="../index.html#work">← 전체 작업</a>
+  <a class="btn primary lift" href="https://hyeokjaemoon.github.io/stack-overrun/">다음 작업: Stack Overrun 플레이 →</a>
+</nav>
+</main>
+</div>
+</body>
+</html>
