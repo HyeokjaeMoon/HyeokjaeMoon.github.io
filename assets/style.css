@@ -157,6 +157,29 @@ section { padding-bottom: 80px; }
 .step4 h3 { margin: 8px 0 6px; font-size: 17px; }
 .step4 p { margin: 0; font-size: 14px; line-height: 1.6; color: var(--muted); }
 
+/* 이력 */
+.hist { list-style: none; margin: 0; padding: 0; position: relative; }
+.hist::before { content: ""; position: absolute; left: 189px; top: 10px; bottom: 10px; border-left: 2px dashed var(--line); }
+.hist li { position: relative; display: grid; grid-template-columns: 170px 40px minmax(0, 1fr); align-items: start; padding: 12px 0; }
+.h-date { font-size: 14px; color: var(--muted); padding-top: 4px; text-align: right; padding-right: 8px; }
+.h-dot { width: 16px; height: 16px; margin: 6px 0 0 12px; border-radius: 8px; background: var(--bg); border: 3px solid var(--line); position: relative; z-index: 1; }
+.h-body { display: flex; flex-direction: column; gap: 4px; padding: 14px 18px; border-radius: 18px; background: var(--surface); border: 1px solid var(--line); }
+.h-body strong { font-size: 17px; line-height: 1.45; }
+.h-body .muted { font-size: 14px; line-height: 1.6; }
+.h-tag { align-self: flex-start; padding: 2px 10px; border-radius: 10px; font-family: var(--hand); font-size: 16px; background: var(--tint); color: var(--green-ink); }
+.hist li.now .h-dot { background: var(--green); border-color: var(--green); box-shadow: 0 0 0 5px var(--tint); }
+.hist li.now .h-body { border: 2px solid var(--green); }
+.hist li.now .h-date { color: var(--green-ink); font-weight: 500; }
+.hist li.award .h-dot { border-color: var(--green); }
+.hist li.award .h-tag { background: var(--ink); color: var(--bg); transform: rotate(-3deg); }
+@media (max-width: 640px) {
+  .hist::before { left: 7px; }
+  .hist li { grid-template-columns: 28px minmax(0, 1fr); grid-template-areas: "dot date" "dot body"; row-gap: 6px; }
+  .h-dot { grid-area: dot; margin: 4px 0 0 0; }
+  .h-date { grid-area: date; text-align: left; padding: 0; }
+  .h-body { grid-area: body; }
+}
+
 /* 대표 사례 */
 .case { position: relative; display: flex; flex-wrap: wrap; margin-bottom: 28px; color: var(--ink); }
 .case .media { flex: 1 1 480px; position: relative; padding: 18px; background: var(--tint); border-radius: 27px; }
